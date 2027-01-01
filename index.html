@@ -30,8 +30,8 @@
         }
 
         header img {
-            width: 120px;  /* Standardized logo size for devices */
-            height: auto;  /* Maintains aspect ratio */
+            height: 56px;  /* Whole pixels keep the logo edges sharp */
+            width: auto;  /* Maintains aspect ratio */
             margin-bottom: 100px;  /* Increased spacing below logo */
         }
 
@@ -59,18 +59,19 @@
             }
 
             header img {
-                width: 100px;  /* Slightly smaller logo on smaller screens */
+                height: 48px;  /* Slightly smaller logo on smaller screens */
             }
         }
     </style>
 </head>
 <body>
 <header>
-    <img src="images/logo.png" alt="ganogoc logo">
+    <img src="images/logo.svg" alt="ganogoc logo">
     <p>Empowering Your Digital Future</p>
 </header>
 <footer>
-    <p>© 2025 ganogoc. All rights reserved.</p>
+    <p>© <span id="year">2027</span> ganogoc. All rights reserved.</p>
 </footer>
+<script>document.getElementById("year").textContent = Math.max(2027, new Date().getFullYear());  // 2027, then follows the current year</script>
 </body>
 </html>
